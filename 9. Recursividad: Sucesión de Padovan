@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+int padovan(int n) {
+    if (n == 0 || n == 1 || n == 2) {
+        return 1;
+    } else {
+        return padovan(n - 2) + padovan(n - 3);
+    }
+}
+
+int main() {
+    int n;
+    cout << "Ingrese cantidad de terminos: ";
+    cin >> n;
+
+    for (int i = 0; i < n; i++) {
+        cout << padovan(i) << " ";
+    }
+    cout << endl;
+
+    return 0;
+}
