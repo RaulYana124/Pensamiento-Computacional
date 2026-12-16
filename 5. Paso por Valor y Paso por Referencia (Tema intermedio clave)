@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+void porValor(int x) {
+    x = x + 10;
+}
+
+void porReferencia(int &x) {
+    x = x + 10;
+}
+
+int main() {
+    int num = 5;
+    porValor(num);
+    cout << "Despues de porValor: " << num << endl;
+
+    porReferencia(num);
+    cout << "Despues de porReferencia: " << num << endl;
+
+    return 0;
+}
