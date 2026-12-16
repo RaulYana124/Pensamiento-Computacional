@@ -1,0 +1,25 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+struct Postulante {
+    string nombres;
+    string escuela;
+    string dni;
+    int edad;
+};
+
+int main() {
+    Postulante datos;
+    datos.nombres = "Juan";
+    datos.escuela = "Ingenieria de Inteligencia Artificial y Ciencia de Datos";
+    datos.dni = "02441644";
+    datos.edad = 18;
+
+    cout << datos.nombres << endl;
+    cout << datos.escuela << endl;
+    cout << datos.dni << endl;
+    cout << datos.edad << endl;
+
+    return 0;
+}
