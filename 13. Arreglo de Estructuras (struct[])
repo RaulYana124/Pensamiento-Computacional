@@ -1,0 +1,37 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+struct Postulante {
+    string nombres;
+    string escuela;
+    string dni;
+    int edad;
+};
+
+int main() {
+    const int CANT = 2;
+    Postulante datos[CANT];
+
+    for (int i = 0; i < CANT; i++) {
+        cin.ignore();
+        cout << "Nombres: ";
+        getline(cin, datos[i].nombres);
+        cout << "Escuela: ";
+        getline(cin, datos[i].escuela);
+        cout << "DNI: ";
+        cin >> datos[i].dni;
+        cout << "Edad: ";
+        cin >> datos[i].edad;
+    }
+
+    cout << "\n--- Registros ---\n";
+    for (int i = 0; i < CANT; i++) {
+        cout << datos[i].nombres << " | "
+             << datos[i].escuela << " | "
+             << datos[i].dni << " | "
+             << datos[i].edad << endl;
+    }
+
+    return 0;
+}
